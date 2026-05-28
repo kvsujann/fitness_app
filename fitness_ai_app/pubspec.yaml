@@ -1,0 +1,57 @@
+name: fitness_ai_app
+description: "AI Fitness Coach - Premium Mobile App"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Firebase
+  firebase_core: ^3.3.0
+  firebase_auth: ^5.1.4
+  cloud_firestore: ^5.2.1
+  google_sign_in: ^6.2.1
+
+  # State management
+  flutter_riverpod: ^2.5.1
+
+  # Navigation
+  go_router: ^13.2.0
+
+  # UI & Fonts
+  google_fonts: ^6.2.1
+
+  # Animations
+  animate_do: ^3.3.4
+
+  # Charts
+  fl_chart: ^0.68.0
+
+  # HTTP (for AI API)
+  http: ^1.2.1
+
+  # Local storage
+  shared_preferences: ^2.2.3
+
+  # Utils
+  intl: ^0.19.0
+  percent_indicator: ^4.2.3
+  smooth_page_indicator: ^1.1.0
+  uuid: ^4.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
